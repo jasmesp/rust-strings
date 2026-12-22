@@ -2,7 +2,7 @@
 
 use std::{array, io::stdin, vec};
 
-fn string_concat(x: &str, y: &str) -> std::io::Result<()> {
+fn string_concat(x: &str, y: &str) -> String {
     let mut new_string = String::new();
     let  fuck_rust: vec::Vec<&str> = [x, y].to_vec();
     println!("{:?}", fuck_rust);
@@ -16,7 +16,7 @@ fn string_concat(x: &str, y: &str) -> std::io::Result<()> {
     new_string.push_str(y);
     println!("{}", &new_string);
     println!("new_string: {}", new_string);
-    return Ok(());
+    return new_string;
 }
 
 fn main() -> std::io::Result<()> {
@@ -32,8 +32,8 @@ fn main() -> std::io::Result<()> {
     if (x.contains(("rv"))) {
         println!("i love {:?}", string_concat("pretty", "irene"));
     } else {
-        println!("no, try minjeong!");
-        string_concat("pretty", "minjeong");
+        println!("no, try minjeong!\n");
+        println!("i love {:?}", string_concat("pretty ", "minjeong"));
     }
     return Ok(());
 }
