@@ -15,6 +15,7 @@ fn string_concat(x: &str, y: &str) -> std::io::Result<()> {
     new_string.push_str(x);
     new_string.push_str(y);
     println!("{}", &new_string);
+    println!("new_string: {}", new_string);
     return Ok(());
 }
 
