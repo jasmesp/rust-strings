@@ -34,6 +34,5 @@ fn main() -> std::io::Result<()> {
         println!("no, try minjeong!");
         string_concat("pretty", "minjeong");
     }
-    string_concat("pretty", "irene");
     return Ok(());
 }
