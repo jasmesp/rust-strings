@@ -2,11 +2,11 @@
 
 use std::io::stdin;
 
-fn string_concat(x: String, y: String) -> std::io::Result<()> {
-    let mut newString = String::new();
+fn string_concat(x: &str, y: &str) -> std::io::Result<()> {
+    let mut newString = String::new(&x, &y);
 
-    newString = String::clone_from(&mut self, x);
-    println!("{}", newString);
+    // newString = "x";
+    println!("{}", &newString);
     return Ok();
 }
 
